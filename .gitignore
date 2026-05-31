@@ -1,0 +1,4 @@
+.env
+chrome_langchain_db/
+.venv/
+__pycache__/
